@@ -97,6 +97,8 @@ As variáveis `V1` até `V28` são componentes transformados por PCA. Portanto, 
 
 O projeto foi desenvolvido no Google Colab.
 
+[Abrir notebook de detecção de fraudes](./deteccao_fraudes_cartao_credito.ipynb)
+
 1. Acesse o notebook disponível neste repositório.
 2. Abra-o no Google Colab.
 3. Execute as células na sequência apresentada.
